@@ -57,7 +57,7 @@ class adxl343:
         yd1 = self.read_register(0x34)
         yd2 = self.read_register(0x35)
         yd = np.int16(((yd1 << 8) | (yd2))) /256
-        return yd * 0.0039
+        return yd * 0.0039 
 
     def read_z_axis(self):
         """ Read the two bytes for the axis, return a floating point g value on a +/-2g scale. """
