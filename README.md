@@ -9,3 +9,5 @@ Anthony Bellahcen, Joshua Sullivan
 | 1/29/2025  | 6:36PM | Anthony Bellahcen                  | Wrote changes to code         |
 | 1/29/2025  | 6:36PM | Joshua Sullivan                    | Ran code and analyzed results |
 | 2/5/2025   | 5:52PM | Joshua Sullivan, Anthony Bellahcen | Wrote code and debugged       |
+| 2/12/2025  | 6:04PM | Anthony Bellahcen                  | Worked on publish code        |
+| 2/12/2025  | 6:04PM | Joshua Sullivan                    | Worked out bugs               |
