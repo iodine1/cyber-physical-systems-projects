@@ -11,3 +11,5 @@ Anthony Bellahcen, Joshua Sullivan
 | 2/5/2025   | 5:52PM | Joshua Sullivan, Anthony Bellahcen | Wrote code and debugged       |
 | 2/12/2025  | 6:04PM | Anthony Bellahcen                  | Worked on publish code        |
 | 2/12/2025  | 6:04PM | Joshua Sullivan                    | Worked out bugs               |
+| 2/26/2025  | 6:28PM | Joshua Sullivan                    | Translated truth table        |
+| 2/26/2025  | 6:28PM | Anthony Bellahcen                  | Worked on sv file bugs        |
