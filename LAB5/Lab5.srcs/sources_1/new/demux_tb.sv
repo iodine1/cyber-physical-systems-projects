@@ -40,51 +40,51 @@ module demux_tb;
         #10
 
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,0,0,0, 0,0,0,0,0,0,0,0);
+        demux_test(0,0,0,0, 0,0,0,0,0,0,0,0);
 
         //more test cases here!
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(1,0,0,0, 0,0,0,0,0,0,0,0);
+        demux_test(1,0,0,0, 0,0,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,1,0,0, 0,0,0,0,0,0,0,0);
+        demux_test(0,1,0,0, 0,0,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,0,1,0, 0,0,0,0,0,0,0,0);
+        demux_test(0,0,1,0, 0,0,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(1,1,0,0, 0,0,0,0,0,0,0,0);
+        demux_test(1,1,0,0, 0,0,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(1,1,1,0, 0,0,0,0,0,0,0,0);
+        demux_test(1,1,1,0, 0,0,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,1,1,0, 0,0,0,0,0,0,0,0);
+        demux_test(0,1,1,0, 0,0,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,0,0,1, 1,0,0,0,0,0,0,0);
+        demux_test(0,0,0,1, 1,0,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,0,1,1, 0,1,0,0,0,0,0,0);
+        demux_test(0,0,1,1, 0,1,0,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,1,0,1, 0,0,1,0,0,0,0,0);
+        demux_test(0,1,0,1, 0,0,1,0,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(0,1,1,1, 0,0,0,1,0,0,0,0);
+        demux_test(0,1,1,1, 0,0,0,1,0,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(1,0,0,1, 0,0,0,0,1,0,0,0);
+        demux_test(1,0,0,1, 0,0,0,0,1,0,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(1,0,1,1, 0,0,0,0,0,1,0,0);
+        demux_test(1,0,1,1, 0,0,0,0,0,1,0,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(1,1,0,1, 0,0,0,0,0,0,1,0);
+        demux_test(1,1,0,1, 0,0,0,0,0,0,1,0);
         
         $monitor("%h%h%h%h%h%h%h%h", d0,d1,d2,d3,d4,d5,d6,d7);
-        decoder_test(1,1,1,1, 0,0,0,0,0,0,0,1);
+        demux_test(1,1,1,1, 0,0,0,0,0,0,0,1);
         
 
         $display("@@@Passed");
