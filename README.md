@@ -13,3 +13,5 @@ Anthony Bellahcen, Joshua Sullivan
 | 2/12/2025  | 6:04PM | Joshua Sullivan                    | Worked out bugs               |
 | 2/26/2025  | 6:28PM | Joshua Sullivan                    | Translated truth table        |
 | 2/26/2025  | 6:28PM | Anthony Bellahcen                  | Worked on sv file bugs        |
+| 3/09/2025  | 8:08PM | Joshua Sullivan                    | Debugged tb errors            |
+| 3/09/2025  | 8:08PM | Anthony Bellahcen                  | Developed ALU logic           |
