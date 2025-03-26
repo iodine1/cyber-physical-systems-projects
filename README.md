@@ -15,3 +15,5 @@ Anthony Bellahcen, Joshua Sullivan
 | 2/26/2025  | 6:28PM | Anthony Bellahcen                  | Worked on sv file bugs        |
 | 3/09/2025  | 8:08PM | Joshua Sullivan                    | Debugged tb errors            |
 | 3/09/2025  | 8:08PM | Anthony Bellahcen                  | Developed ALU logic           |
+| 3/26/2025  | 7:07PM | Joshua Sullivan                    | Worked on bug detection       |
+| 3/26/2025  | 7:07PM | Anthony Bellahcen                  | Worked on issues with tb      |
