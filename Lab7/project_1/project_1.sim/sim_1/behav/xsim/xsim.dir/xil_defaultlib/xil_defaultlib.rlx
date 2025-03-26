@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 18 2020
+09:20:35
+/nfs/nfs2/home/abellah/CPS-Digital-Design/Lab7/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1605673889,verilog,,,,glbl,,uvm,,,,,,
+/nfs/nfs2/home/abellah/CPS-Digital-Design/Lab7/project_1/project_1.srcs/sources_1/new/debounce.sv,1741815277,systemVerilog,,/nfs/nfs2/home/abellah/CPS-Digital-Design/Lab7/project_1/project_1.srcs/sources_1/new/saturating_counter.sv,,debounce,,uvm,,,,,,
+/nfs/nfs2/home/abellah/CPS-Digital-Design/Lab7/project_1/project_1.srcs/sources_1/new/saturating_counter.sv,1743027328,systemVerilog,,/nfs/nfs2/home/abellah/CPS-Digital-Design/Lab7/project_1/project_1.srcs/sources_1/new/saturating_counter_tb.sv,,saturating_counter,,uvm,,,,,,
+/nfs/nfs2/home/abellah/CPS-Digital-Design/Lab7/project_1/project_1.srcs/sources_1/new/saturating_counter_tb.sv,1743028293,systemVerilog,,,,testbench,,uvm,,,,,,
+/nfs/nfs2/home/abellah/CPS-Digital-Design/Lab7/project_1/project_1.srcs/sources_1/new/top.sv,1741815137,systemVerilog,,,,top,,uvm,,,,,,
